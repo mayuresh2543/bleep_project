@@ -1,0 +1,5 @@
+vehicle_id,brand,daily_rate,seats,available
+V001,Toyota Camry,2500.0,5,True
+V002,Honda Civic,2000.0,5,False
+V003,Hyundai Creta,3000.0,5,True
+V004,Maruti,3400.0,4,True

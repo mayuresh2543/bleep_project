@@ -1,0 +1,4 @@
+rental_id,vehicle_id,customer_name,days,total_charge,status
+R001,V001,Rohan Kulkarni,3,7500.00,Returned
+R002,V002,Priya Nair,4,8000.00,Active
+R003,V004,Mayuresh,5,17000.00,Returned
