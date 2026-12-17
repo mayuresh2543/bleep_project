@@ -37,7 +37,7 @@ class RentalSystem:
 
     def save_data(self):
         try:
-            with open(self.vehicles_file, "w") as f:
+            with open(self.vehicles_file, "w", newline="") as f:
                 writer = csv.writer(f)
                 writer.writerow(["vehicle_id", "brand", "daily_rate", "seats", "available"])
                 for v in self.vehicles:
@@ -49,7 +49,7 @@ class RentalSystem:
                         v.is_available(),
                     ])
 
-            with open(self.rentals_file, "w") as f:
+            with open(self.rentals_file, "w", newline="") as f:
                 writer = csv.writer(f)
                 writer.writerow(["rental_id", "vehicle_id", "customer_name", "days", "total_charge", "status"])
                 for r in self.rentals:
@@ -102,7 +102,7 @@ class RentalSystem:
         days = int(input("Number of days: "))
         total = vehicle.calculate_charge(days)
 
-        rental_id = f"R{len(self.rentals):03d}"
+        rental_id = f"R{len(self.rentals) + 1:03d}"
         rental = Rental(rental_id, vehicle.get_vehicle_id(), name, days, total)
         vehicle.set_available(False)
         self.rentals.append(rental)
