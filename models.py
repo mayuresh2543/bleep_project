@@ -4,7 +4,7 @@ from abc import ABC, abstractmethod
 class Vehicle(ABC):
     def __init__(self, vehicle_id, brand, daily_rate, available=True):
         self._vehicle_id = vehicle_id.strip().upper()
-        self._brand = brand
+        self._brand = brand.strip()
         self._daily_rate = 0.0
         self.set_daily_rate(daily_rate)
         self._available = available
@@ -49,7 +49,7 @@ class Car(Vehicle):
         return self._daily_rate * days
 
     def __str__(self):
-        status = str(self._available)
+        status = "Available" if self._available else "Rented"
         return f"{self._vehicle_id} | {self._brand} | {self._seats} seats | Rs. {self._daily_rate:.2f}/day | {status}"
 
 
