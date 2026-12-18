@@ -129,6 +129,14 @@ class RentalSystem:
         raise ValueError("Active rental not found.")
 
     def show_charge(self):
+        if not self.vehicles:
+            print("No vehicles found.")
+            return
+
+        print("\nVehicles:")
+        for v in self.vehicles:
+            print(v)
+
         vid = input("Vehicle ID: ")
         days = int(input("Number of days: "))
         vehicle = self.find_vehicle(vid)
