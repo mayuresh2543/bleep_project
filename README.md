@@ -31,6 +31,7 @@ bleep_project/
 ├── data/
 │   ├── vehicles.csv
 │   └── rentals.csv
+├── images/             # Console output screenshots
 └── README.md
 ```
 
@@ -39,3 +40,23 @@ bleep_project/
 ```bash
 python main.py
 ```
+
+## Screenshots
+
+### Menu
+![Menu](images/1_menu.png)
+
+### Add Vehicle
+![Add Vehicle](images/2_add_vehicle.png)
+
+### Rent Vehicle
+![Rent Vehicle](images/3_rent_vehicle.png)
+
+### Return Vehicle
+![Return Vehicle](images/4_return_vehicle.png)
+
+### Calculate Rental Charge
+![Calculate Rental Charge](images/5_calculate_charge.png)
+
+### Save Records
+![Save Records](images/6_save_records.png)
